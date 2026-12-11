@@ -78,7 +78,7 @@ class API():
             except json.decoder.JSONDecodeError:
                 print('Ошибка!')
                 continue
-            print(f'API: {findk} | Статус код: {templink.status_code} | Тип страницы: {typelink} | Развертка ключей: \n {keyjson} | Развертка масива: \n {datam} ')
+            print(f'API: {findk} | Статус код: {templink.status_code} | Тип страницы: {typelink} | Развертка ключей: \n {keyjson} | Развертка масива: \n {json.dumps(datam, indent=2, ensure_ascii=False)}')
         if not finded_links:
             print('Не найдено!')
         sql.all_dump(dumpik,v.study_quest)
